@@ -79,6 +79,7 @@ The first three links follow the upstream development branch. Match them to your
 - [Awesome Pi Roam Plugins](https://github.com/Zhuocheng-Lang/awesome-pi-roam-plugins) by Zhuocheng-Lang — A plugin-focused list with English and Chinese editions and a section on what doesn’t qualify as a Roam plugin. ![GitHub stars for Awesome Pi Roam Plugins](https://img.shields.io/github/stars/Zhuocheng-Lang/awesome-pi-roam-plugins?style=flat-square&label=stars)
 - [Pi Roam Directory](https://github.com/exomoon0/pi-roam-directory) by exomoon0 — Browse by category or use the JSON catalog to explore plugins and apps programmatically. ![GitHub stars for Pi Roam Directory](https://img.shields.io/github/stars/exomoon0/pi-roam-directory?style=flat-square&label=stars)
 - [Marketplace](https://github.com/followdeKlerk/pi-roam-marketplace) by followdeKlerk — Browse, search and one-click install community plugins from pi-roam-directory, inside Roam. ![GitHub stars for Marketplace](https://img.shields.io/github/stars/followdeKlerk/pi-roam-marketplace?style=flat-square&label=stars)
+- [The First Week: a field report on Pi Roam plugins](https://radius.earendil.com/artifact/01may2700te9m90v7zpj690f72) — Second-edition field report on the plugins people reached for in Pi Roam’s first week, what held up and what didn’t. Hosted on Radius; the shared link expires in December 2027.
 
 ## Contribute
 
