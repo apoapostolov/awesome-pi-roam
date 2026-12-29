@@ -2,6 +2,12 @@
 
 A community guide to [Pi Roam](https://pi.dev/roam), Earendil’s platform for working with agents and other people from a browser. Find a first project, pick a plugin for a specific job, or build your own. Independent and unofficial.
 
+## Rising
+
+New plugins gaining traction — they clear the list's quality bar and are picking up stars or discussion. Maintained automatically; the sections below are hand-picked.
+
+- [Pigma ★ 15](https://github.com/forktheseguys/pig) — Mini Figma in Pi. Short for Pigma. You and your agent sketch screens on one canvas.
+
 ## Start here
 
 1. **Get running.** Choose Pi Roam on the [download page](https://pi.dev/download). For the story behind the browser interface, read [Pi Goes Roaming](https://earendil.com/posts/pi-roam/).
