@@ -45,6 +45,7 @@ Community entries describe what the authors document, not a compatibility test o
 - [Workbench](https://github.com/Excoriate/pi-roam-workbench) ★ 3 — Follow a request through the code and predict what happens before revealing each step.
 - [Notebook Studio](https://github.com/lutfikeskin/pi-roam-notebook) ★ 0 — Review saved Jupyter outputs and edit cells in Files. Running Python is optional and owner-only.
 - [Token Cache Meter](https://github.com/Soleone/pi-roam-token-cache-meter) ★ 0 — Check how much session input came from the cache versus how much was uncached.
+- [Proof review](https://github.com/sudoish/pi-review) ★ 0 — Have an agent run a GitHub pull request before and after the change, then approve, comment or request changes from one page showing what held, what failed and what wasn’t run. It runs that code on your machine without a sandbox, and needs `git` and a signed-in `gh`. Built and tested on Pi Roam 1.11.0; a review queue that can approve on its own is off by default.
 
 ## Choose where work runs
 
