@@ -43,6 +43,7 @@ Community entries describe what the authors document, not a compatibility test o
 - [Questions](https://github.com/sudoish/pi-ask) ★ 1 — Answer an agent’s choices and confirmations by picking in the chat, with its recommendation marked. Requires Pi Roam 1.10+. The model decides when to use it, and a message you write meanwhile waits until you answer or close the card.
 - [Roam TTY](https://github.com/globo-gobo-99/roam-tty) ★ 0 — Drive a live session from a terminal: list sessions without waking idle workers, read recent history, send or stop a turn, and stream tokens and tool activity over a WebSocket. The bridge answers on loopback only unless you set `ROAM_TTY_TOKEN`, and anything holding that token can type into your sessions. The README names no required Roam version or install command.
 - [Memory](https://github.com/silacode/pi-roam-memory) ★ 0 — Time-aware memory for Pi Roam stored as Obsidian Markdown, with local search and optional journaling. Requires Pi Roam 1.10.x; storage, keys and private-note handling are detailed in the README.
+- [Session tags](https://github.com/kanker2/pi-roam-session-tags) ★ 0 — Mark sessions with colour tags that everyone who can open the session sees, and find them grouped by tag in the Coding sidebar. Requires Pi Roam 1.10+; only owners can name the tags.
 
 ## Prompting
 
