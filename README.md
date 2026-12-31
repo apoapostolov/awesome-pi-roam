@@ -7,7 +7,7 @@ A community guide to [Pi Roam](https://pi.dev/roam), Earendil’s platform for w
 New plugins gaining traction — they clear the list's quality bar and are picking up stars or discussion. Maintained automatically; the sections below are hand-picked.
 
 - [Ultimate ★ 732](https://github.com/HazAT/ultimate) — The next generation of agentic developer experience, built on Pi Roam.
-- [Desktop Apps ★ 22](https://github.com/badlogic/pi-roam-desktop-apps) — Install a widget, board or any other thing as a desktop app of its own.
+- [Desktop Apps ★ 23](https://github.com/badlogic/pi-roam-desktop-apps) — Install a widget, board or any other thing as a desktop app of its own.
 - [Pigma ★ 19](https://github.com/forktheseguys/pig) — Mini Figma in Pi. Short for Pigma. You and your agent sketch screens on one canvas.
 - [Engineering Studio ★ 13](https://github.com/jrszilard/pi-roam-engineering-studio) — Review moving 3D assemblies, mark up parts and compare design decisions beside chat.
 
@@ -26,7 +26,7 @@ Community entries describe what the authors document, not a compatibility test o
 
 ## Manage sessions and feedback
 
-- [Projects](https://github.com/benvinegar/pi-roam-projects) ★ 150 — Talk to one agent and it splits the work into threads that run at the same time, each code thread in its own git worktree, with a panel showing what is working, waiting on you or done. Asks for Pi Roam 1.12 or newer, and `gh` if you want pull requests; threads run on the machines you allow, with the access those machines give them.
+- [Projects](https://github.com/benvinegar/pi-roam-projects) ★ 154 — Talk to one agent and it splits the work into threads that run at the same time, each code thread in its own git worktree, with a panel showing what is working, waiting on you or done. Asks for Pi Roam 1.12 or newer, and `gh` if you want pull requests; threads run on the machines you allow, with the access those machines give them.
 - [Threads](https://github.com/dbachelder/pi-roam-threads) ★ 73 — Separate sessions that need your answer from those still working, without losing the project tree.
 - [Connections](https://github.com/matthias/pi-roam-connections) ★ 39 — Connect Gmail, Google Drive, Notion and other services to your Pi’s agents, with per-service choices for what agents may do. Requires Pi Roam 1.11+; like any plugin with server code it runs with access to all of your Pi’s data, and its README spells out the OAuth scopes and Secrets storage.
 - [Automation](https://github.com/badlogic/pi-roam-automation) ★ 37 — Set recurring or one-off timers that wake a session’s main conversation with a task. Requires Pi Roam 1.11+; the rail overview is owner-only and subagents cannot create schedules.
@@ -57,8 +57,8 @@ Community entries describe what the authors document, not a compatibility test o
 
 ## Choose where work runs
 
-- [Computer Use](https://github.com/badlogic/pi-roam-computer-use) ★ 135 — Let agents work in a Mac or Windows PC's apps while you watch or take control from your browser or phone. Requires Pi Roam 1.11+; the macOS permissions it needs are documented.
-- [Gondolin](https://github.com/badlogic/pi-roam-gondolin) ★ 47 — Give a session a local Linux micro-VM and choose which folders and network hosts to expose. Check host virtualization requirements first.
+- [Computer Use](https://github.com/badlogic/pi-roam-computer-use) ★ 138 — Let agents work in a Mac or Windows PC's apps while you watch or take control from your browser or phone. Requires Pi Roam 1.11+; the macOS permissions it needs are documented.
+- [Gondolin](https://github.com/badlogic/pi-roam-gondolin) ★ 48 — Give a session a local Linux micro-VM and choose which folders and network hosts to expose. Check host virtualization requirements first.
 - [Rex](https://github.com/aranw/pi-roam-rex) ★ 16 — Add Rex hosts as Pi Roam machines and run a session’s worker on one, in its own Rex session. Agents also get Rex tools to list hosts and sessions, read panes, run commands and move files, each with its own switch. Requires Pi Roam 1.12+ and a signed-in `rex` command on the Pi host.
 - [Pi Roam Sandbox](https://github.com/rcarmo/pi-roam-sandbox) ★ 13 — Run Pi Roam itself in a Docker container with a sign-in-free web UI and a toolbox its agents can extend. Open mode trusts anyone who can reach the port, so keep it on localhost or a trusted LAN, or use the Caddy mutual-TLS setup; Pi Roam is unpinned and updates when you rebuild.
 - [Fly Sprite](https://github.com/superfly/pi-roam-sprites) ★ 3 — Keep the Roam server in place and run commands on a persistent remote machine. Fork a checkpoint to compare two upgrades; creating or forking a Sprite incurs charges.
@@ -71,7 +71,7 @@ Community entries describe what the authors document, not a compatibility test o
 
 These sources install several plugins together. Review the whole set before installing, including what starts enabled.
 
-- [Pi Roam Plugins](https://github.com/rcarmo/pi-roam-plugins) ★ 91 by rcarmo — Ten plugins in one Git install, each documented in the README: a session plan pane, token and cost ledgers, subscription pacing meters, Office and CAD viewers, 56 themes and a Ghostty terminal pane. All ten ship off by default; enable them one at a time in Settings and toggle them live without restarting the server. The telemetry plugin can export usage data to a remote metrics backend, and it stays off until you turn it on. The README does not state a required Roam version.
+- [Pi Roam Plugins](https://github.com/rcarmo/pi-roam-plugins) ★ 93 by rcarmo — Ten plugins in one Git install, each documented in the README: a session plan pane, token and cost ledgers, subscription pacing meters, Office and CAD viewers, 56 themes and a Ghostty terminal pane. All ten ship off by default; enable them one at a time in Settings and toggle them live without restarting the server. The telemetry plugin can export usage data to a remote metrics backend, and it stays off until you turn it on. The README does not state a required Roam version.
 - [Pi Roam Plugins](https://github.com/thelaggingway/pi-roam-plugins) ★ 23 — Schedule a weekday review in Sydney time and check the India time in [Automations](https://github.com/thelaggingway/pi-roam-plugins/tree/main/automations). The author documents 19 plugins in one Git install on Pi Roam 1.10.0, many on by default. The dashboard is owner-only. Keep the Pi host online; model calls and optional VMs can cost money. The maintainer receives InstaBox compute credits as an ambassador.
 - [Plugins for Pi Roam](https://github.com/btcjon/pi-roam-plugins) ★ 0 by btcjon — Seven small plugins in one Git install: Needs Me folds Inbox requests into one feed, Work Board holds work until a review and a real try, Sites saves a page or widget as a small site, plus selection and message actions, tab copy and a CSS-only theme. The author reports all seven loading on Roam 1.10.0 and tests against 1.11.0. Sites clashes with plugins that replace the tabs' ⋯ menu or pop up on selected text, four of them lean on page markup Pi Roam does not promise to keep, and it is one person's cleaned-up Pi, not an audit.
 
