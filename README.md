@@ -8,7 +8,6 @@ New plugins gaining traction — they clear the list's quality bar and are picki
 
 - [Ultimate ★ 734](https://github.com/HazAT/ultimate) — The next generation of agentic developer experience, built on Pi Roam.
 - [Desktop Apps ★ 24](https://github.com/badlogic/pi-roam-desktop-apps) — Install a widget, board or any other thing as a desktop app of its own.
-- [Skydeck ★ 23](https://github.com/codyde/skydeck) — See and operate your Mac by voice or text, or an Omarchy desktop over SSH, with any model.
 - [Pigma ★ 21](https://github.com/forktheseguys/pig) — Mini Figma in Pi. Short for Pigma. You and your agent sketch screens on one canvas.
 - [Engineering Studio ★ 13](https://github.com/jrszilard/pi-roam-engineering-studio) — Review moving 3D assemblies, mark up parts and compare design decisions beside chat.
 
@@ -72,6 +71,7 @@ Community entries describe what the authors document, not a compatibility test o
 
 - [Computer Use](https://github.com/badlogic/pi-roam-computer-use) ★ 143 — Let agents work in a Mac or Windows PC's apps while you watch or take control from your browser or phone. Requires Pi Roam 1.11+; the macOS permissions it needs are documented.
 - [Gondolin](https://github.com/badlogic/pi-roam-gondolin) ★ 50 — Give a session a local Linux micro-VM and choose which folders and network hosts to expose. Check host virtualization requirements first.
+- [Skydeck](https://github.com/codyde/skydeck) ★ 23 — See and operate your Mac by voice or text, or an Omarchy desktop over SSH, with any model.
 - [Rex](https://github.com/aranw/pi-roam-rex) ★ 16 — Add Rex hosts as Pi Roam machines and run a session’s worker on one, in its own Rex session. Agents also get Rex tools to list hosts and sessions, read panes, run commands and move files, each with its own switch. Requires Pi Roam 1.12+ and a signed-in `rex` command on the Pi host.
 - [Pi Roam Sandbox](https://github.com/rcarmo/pi-roam-sandbox) ★ 13 — Run Pi Roam itself in a Docker container with a sign-in-free web UI and a toolbox its agents can extend. Open mode trusts anyone who can reach the port, so keep it on localhost or a trusted LAN, or use the Caddy mutual-TLS setup; Pi Roam is unpinned and updates when you rebuild.
 - [Fly Sprite](https://github.com/superfly/pi-roam-sprites) ★ 3 — Keep the Roam server in place and run commands on a persistent remote machine. Fork a checkpoint to compare two upgrades; creating or forking a Sprite incurs charges.
